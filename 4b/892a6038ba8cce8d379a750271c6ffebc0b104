@@ -1,0 +1,21 @@
+sdk-core/src/main/java/io/milvus/v2/service/vector/VectorService.java
+  s_46ce7285c2a8d5::t_92abfa291f5ccd 1147
+sdk-core/src/test/java/io/milvus/integration/v2/service/vector/VectorRunAnalyzerTest.java
+  s_46ce7285c2a8d5::t_3c66fcf793dd35 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b892a6038ba8cce8d379a750271c6ffebc0b104",
+  "prompts": {},
+  "sessions": {
+    "s_46ce7285c2a8d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2d0-1741-78d3-83c3-403d51a3c210",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lianyu.sun <lianyu.sun@ly.com>"
+    }
+  }
+}
